@@ -30,15 +30,5 @@ Tutor Académico: Gabriela Martínez Bordes
 * L_fixed: Función para asignación de puntos de desplazamiento cero
 * C#_F1_0: Código del Caso # con mallas escalables 
 ***
-## Tag
 
-### TRABAJO ESPECIAL DE GRADO 
-Presentado ante la Ilustre Universidad Simón Bolívar
-como requisito parcial para optar al título de 
-Magister en Ingeniería Mecánica
-
-UNIVERSIDAD SIMÓN BOLÍVAR
-DECANATO DE ESTUDIOS DE POSTGRADO
-COORDINACIÓN DE INGENIERÍA MECÁNICA Y CIVIL
-MAESTRÍA EN INGENIERÍA MECÁNICA
 
