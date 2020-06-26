@@ -10,7 +10,7 @@ Welcome to the USB-Topology-Optimization wiki!
 Por:
 Noelia del Mar Walter
 
-Realizado con la asesoría de:
+
 Tutor Académico: Gabriela Martínez Bordes
 
 ## PREFIJOS
