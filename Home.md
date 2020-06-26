@@ -3,7 +3,7 @@ Topology Optimization in Octave and Matlab
 Welcome to the USB-Topology-Optimization wiki!
 
 
-# Codigo para optimización topológica Matlab o Octave
+# Código para optimización topológica Matlab o Octave
 
 ## DISEÑO DE ANDAMIOS UTILIZANDO MÉTODOS DE OPTIMIZACIÓN TOPOLÓGICA PARA DISPOSITIVOS DE REPARACIÓN ÓSEA 
 
